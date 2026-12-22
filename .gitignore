@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+.vscode/
+
+# 真实的交易记录，不要上传到公开仓库
+*.xlsx
+*.csv
+data/private/
